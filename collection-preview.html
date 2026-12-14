@@ -265,6 +265,76 @@ footer{background:var(--espresso);color:var(--cream);padding:66px 0 34px}
   .intro,.exp,.when,.reviews,.book{padding:60px 0}
   .plogos{gap:30px}
 }
+
+/* ---------- MEGA MENU (wide panels) ---------- */
+@media(min-width:1081px){
+  .menu .mi{position:static}
+  .menu .panel{left:0;right:0;top:100%;transform:translateY(8px);border-radius:0;border-left:0;border-right:0;padding:0;display:grid;
+    grid-template-columns:minmax(260px,30%) 1fr;min-height:400px;overflow:hidden;background:var(--bone)}
+  .mi:hover .panel,.mi.open .panel{transform:translateY(0)}
+  .mpimg{background-size:cover;background-position:center}
+  .mpbody{position:relative;padding:40px 48px 30px;display:flex;flex-direction:column}
+  .mpbody .pcols{gap:64px;position:relative;z-index:1}
+  .mpbody .pcol{min-width:190px}
+  .mpbody .pcol h5{font-family:var(--serif);font-weight:500;font-size:24px;letter-spacing:.02em;text-transform:none;color:var(--gold);margin-bottom:16px}
+  .mpbody .pcol a{font-size:15.5px;letter-spacing:.03em;padding:8px 0}
+  .seeall{margin-top:auto;align-self:flex-end;display:flex;align-items:center;gap:12px;color:var(--gold);font-size:15px;letter-spacing:.14em;
+    text-transform:uppercase;font-weight:600;padding-top:26px;position:relative;z-index:1}
+  .seeall:after{content:"";width:28px;height:2px;background:currentColor;box-shadow:none;position:relative}
+  .seeall:hover{color:var(--terra)}
+  .mpbody .contour{position:absolute;right:-40px;bottom:-60px;width:300px;color:var(--gold);opacity:.45;pointer-events:none}
+}
+@media(max-width:1080px){.mpimg,.mpbody .contour{display:none}.seeall{display:block;padding:8px 0;color:var(--terra);font-weight:700}}
+
+/* ---------- THE COLLECTION (filters + cards) ---------- */
+.collection{position:relative;overflow:hidden}
+.collection .contour.c1{position:absolute;left:-90px;top:40px;width:340px;color:var(--gold);opacity:.28;pointer-events:none}
+.cwrap{display:grid;grid-template-columns:250px 1fr;gap:40px;margin-top:48px;align-items:start;position:relative}
+.cfilters{position:sticky;top:96px;display:flex;flex-direction:column;gap:18px}
+.cfilters .fttl{font-family:var(--serif);font-size:22px;font-weight:500}
+.fbox{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:var(--cream)}
+.fbox h4{font-family:var(--serif);font-weight:500;font-size:17px;margin-bottom:10px}
+.fbox label{display:flex;align-items:center;gap:12px;padding:7px 0;font-size:14.5px;color:var(--ink);cursor:pointer}
+.fbox input{appearance:none;-webkit-appearance:none;width:20px;height:20px;border:1.5px solid var(--taupe);border-radius:4px;background:#fff;flex:0 0 auto;cursor:pointer;display:grid;place-items:center}
+.fbox input:checked{background:var(--espresso);border-color:var(--espresso)}
+.fbox input:checked:after{content:"";width:5px;height:10px;border:solid var(--gold-soft);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.fbox input:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.ccount{font-size:12.5px;color:var(--taupe);letter-spacing:.06em}
+.cwrap .pgrid{margin-top:0;grid-template-columns:repeat(3,1fr)}
+.pcard{position:relative}
+.pcard[hidden]{display:none}
+.mchip{position:absolute;top:14px;left:14px;z-index:3;background:rgba(255,252,246,.94);border-radius:6px;padding:6px 11px 6px 9px;display:flex;align-items:center;gap:8px;
+  font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--taupe);font-weight:700;line-height:1.25;box-shadow:0 4px 14px rgba(26,16,6,.12)}
+.mchip svg{width:18px;height:18px;color:var(--terra);flex:0 0 auto}
+.mchip b{display:block;font-family:var(--serif);font-weight:500;font-size:12px;letter-spacing:.12em;color:var(--espresso)}
+.pimg.pstill{background-size:cover;background-position:center}
+.ptype{display:inline-block;margin-left:8px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--taupe);font-weight:700}
+.plink.ex{display:flex;align-items:center;gap:8px}
+.plink.ex:after{content:"\2192";font-size:15px;letter-spacing:0}
+.cempty{grid-column:1/-1;text-align:center;color:var(--ink2);padding:40px 0}
+@media(max-width:1180px){.cwrap .pgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.cwrap{grid-template-columns:1fr;gap:24px}.cfilters{position:static;flex-direction:row;flex-wrap:wrap}.cfilters .fttl{flex:1 1 100%}.fbox{flex:1 1 220px}}
+@media(max-width:680px){.cwrap .pgrid{grid-template-columns:1fr}}
+
+/* ---------- GOLF FEATURE ---------- */
+.golfx{position:relative;overflow:hidden;padding:100px 0;background:var(--cream)}
+.golfx .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center;position:relative;z-index:1}
+.golfx .eyebrow{color:var(--terra)}
+.golfx h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4.4vw,48px);line-height:1.08;margin:14px 0 18px;color:var(--gold);text-wrap:balance}
+.golfx p{color:var(--ink);font-size:16px;max-width:52ch;margin-bottom:14px}
+.gfacts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px}
+.gfacts span{border:1px solid var(--line);background:var(--bone);border-radius:30px;padding:8px 15px;font-size:13px;font-weight:700;color:var(--ink)}
+.gbtns{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.gbtn{border:1.5px solid var(--gold);color:var(--terra2);font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:15px 26px;border-radius:2px}
+.gbtn:hover{background:var(--espresso);border-color:var(--espresso);color:var(--cream)}
+.gbtn.alt{border-color:transparent;padding-left:4px;border-bottom:2px solid var(--gold);border-radius:0;padding:4px 0}
+.gbtn.alt:hover{background:none;color:var(--terra)}
+.gvid{border-radius:10px;overflow:hidden;box-shadow:0 30px 70px rgba(26,16,6,.22);aspect-ratio:16/9;background:#2b2118}
+.gvid video{width:100%;height:100%;object-fit:cover;display:block}
+.golfx .contour{position:absolute;left:-70px;bottom:-90px;width:380px;color:var(--gold);opacity:.4;pointer-events:none}
+.golfx .contour.c2{left:auto;right:-60px;top:-80px;bottom:auto;width:300px;opacity:.25;transform:scaleX(-1)}
+.gnote{font-size:12px;color:var(--taupe);margin-top:14px}
+@media(max-width:1080px){.golfx .grid{grid-template-columns:1fr;gap:36px}.golfx{padding:70px 0}}
 </style>
 
 <header>
@@ -273,49 +343,7 @@ footer{background:var(--espresso);color:var(--cream);padding:66px 0 34px}
       <span><b>African Sky <i>Collection</i></b><small>STAYS &middot; SAFARIS &middot; SOUTHERN AFRICA</small></span></a>
     <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
     <nav class="menu" id="menu">
-      <div class="mi"><a>Stays <i class="car"></i></a>
-        <div class="panel"><div class="pcols">
-          <div class="pcol"><h5>Our Collection</h5>
-            <a href="/thorntree.html">Thorn Tree House &middot; Zambia</a>
-            <a href="/african-sky-beachside-escape.html">Beachside Escape &middot; Cape Town</a>
-            <a href="/african-sky-villas-tours-and-activities.html">African Sky Villas &middot; Marloth Park</a>
-            <a href="#collection">View all stays</a></div>
-        </div></div></div>
-      <div class="mi"><a>Tours &amp; Safaris <i class="car"></i></a>
-        <div class="panel"><div class="pcols">
-          <div class="pcol"><h5>Kruger Safaris</h5>
-            <a href="/african-sky-villas-tours-and-activities.html#activities">Full-Day Safari</a><a href="/african-sky-villas-tours-and-activities.html#activities">Half-Day Morning</a>
-            <a href="/african-sky-villas-tours-and-activities.html#activities">Private Full-Day</a><a href="/african-sky-villas-tours-and-activities.html#activities">Sunset Bush Braai</a></div>
-          <div class="pcol"><h5>River &amp; Bush</h5>
-            <a href="/african-sky-villas-tours-and-activities.html#activities">Komati Tiger Fishing</a><a href="/african-sky-villas-tours-and-activities.html#activities">Sunset River Cruise</a>
-            <a href="/african-sky-villas-tours-and-activities.html#activities">CF Moto Sunset Drive</a><a href="/african-sky-villas-tours-and-activities.html#activities">Thermal Night Drive</a></div>
-          <div class="pcol"><h5>Day Tours</h5>
-            <a href="/african-sky-villas-tours-and-activities.html#activities">Panorama Route</a><a href="/african-sky-villas-tours-and-activities.html#activities">Chimp Eden &amp; Caves</a>
-            <a href="#exp">Eswatini</a><a href="/african-sky-villas-tours-and-activities.html#activities">Maputo &middot; Hlane</a>
-            <a class="pbtn" href="/african-sky-villas-tours-and-activities.html#activities">All tours &amp; activities</a></div>
-        </div></div></div>
-      <div class="mi"><a>Destinations <i class="car"></i></a>
-        <div class="panel"><div class="pcols">
-          <div class="pcol"><h5>South Africa</h5>
-            <a href="/african-sky-villas-tours-and-activities.html">Marloth Park</a><a href="/african-sky-villas-tours-and-activities.html#activities">Kruger National Park</a>
-            <a href="/african-sky-villas-tours-and-activities.html#activities">Panorama Route</a><a href="/african-sky-beachside-escape.html">Cape Town</a></div>
-          <div class="pcol"><h5>Beyond the Border</h5>
-            <a href="/african-sky-villas-tours-and-activities.html#activities">Eswatini</a><a href="/african-sky-villas-tours-and-activities.html#activities">Mozambique</a>
-            <a href="/thorntree.html">Livingstone, Zambia</a><a href="/thorntree-tours.html">Victoria Falls</a></div>
-        </div></div></div>
-      <div class="mi"><a>Experiences <i class="car"></i></a>
-        <div class="panel"><div class="pcols">
-          <div class="pcol simple"><h5>Why Travel With Us</h5>
-            <a href="/african-sky-villas-tours-and-activities.html#activities">Big 5 Safaris</a><a href="/african-sky-beachside-escape.html">Romantic Getaways</a>
-            <a href="/african-sky-villas-tours-and-activities.html">Family Bushveld Stays</a><a href="/african-sky-villas-tours-and-activities.html#activities">River &amp; Water Days</a>
-            <a href="/conservation.html">Conservation &amp; Tap2Protect</a></div>
-        </div></div></div>
-      <div class="mi"><a>About <i class="car"></i></a>
-        <div class="panel"><div class="pcols">
-          <div class="pcol simple"><h5>The Collection</h5>
-            <a href="#intro">Our Story</a><a href="#book">Why Book With Us</a>
-            <a href="#reviews">Guest Reviews</a><a href="/conservation.html">Conservation</a><a href="#footer">Contact</a></div>
-        </div></div></div>
+<div class="mi"><a>The Collection <i class="car"></i></a><div class="panel"><div class="mpimg" style="background-image:url(images/collection/e5b1e59efa.webp)"></div><div class="mpbody"><div class="pcols"><div class="pcol"><h5>Stays</h5><a href="/thorntree.html">Thorn Tree House &middot; Zambia</a><a href="/african-sky-beachside-escape.html">Beachside Escape &middot; Cape Town</a><a href="/african-sky-villas-tours-and-activities.html">African Sky Villas &middot; Marloth Park</a></div><div class="pcol"><h5>Golf &amp; Safari</h5><a href="/golf/">Bushveld Golf &amp; Safari Escape</a><a href="/golf/#days">The five-night itinerary</a><a href="/golf/#courses">The four courses</a></div><div class="pcol"><h5>Tours</h5><a href="/african-sky-villas-tours-and-activities.html#activities">Kruger Safaris &amp; Day Tours</a><a href="/thorntree-tours.html">Victoria Falls &amp; Zambezi</a><a href="/african-sky-beachside-escape.html#experiences">Cape Town Experiences</a></div></div><a class="seeall" href="#collection">See all the Collection</a><svg class="contour" viewBox="0 0 420 420" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 430 C40 340 70 250 130 100 S176 42 206 54 S260 160 300 190 S460 300 520 430"/><path d="M40 430 C70 336 100 260 140 138 S180 80 210 92 S264 198 308 228 S438 312 498 430"/><path d="M70 430 C100 332 130 270 150 176 S184 118 214 130 S268 236 316 266 S416 324 476 430"/><path d="M100 430 C130 328 160 280 160 214 S188 156 218 168 S272 274 324 304 S394 336 454 430"/><path d="M130 430 C160 324 190 290 170 252 S192 194 222 206 S276 312 332 342 S372 348 432 430"/><path d="M160 430 C190 320 220 300 180 290 S196 232 226 244 S280 350 340 380 S350 360 410 430"/><path d="M190 430 C220 316 250 310 190 328 S200 270 230 282 S284 388 348 418 S328 372 388 430"/></svg></div></div></div><div class="mi"><a>Tours &amp; Safaris <i class="car"></i></a><div class="panel"><div class="mpimg" style="background-image:url(images/fullday-sunrise.jpg)"></div><div class="mpbody"><div class="pcols"><div class="pcol"><h5>Kruger Safaris</h5><a href="/african-sky-villas-tours-and-activities.html#activities">Shared Half-Day Safari</a><a href="/african-sky-villas-tours-and-activities.html#activities">Shared Full-Day Safari</a><a href="/african-sky-villas-tours-and-activities.html#activities">Private Safaris</a><a href="/african-sky-villas-tours-and-activities.html#activities">Sunset Bush Braai</a></div><div class="pcol"><h5>River &amp; Bush</h5><a href="/african-sky-villas-tours-and-activities.html#activities">Komati Sunset Cruise</a><a href="/african-sky-villas-tours-and-activities.html#activities">Komati Tiger Fishing</a><a href="/african-sky-villas-tours-and-activities.html#activities">Guided E-Bike Ride</a><a href="/african-sky-villas-tours-and-activities.html#activities">Thermal Night Drive</a></div><div class="pcol"><h5>Day Tours</h5><a href="/african-sky-villas-tours-and-activities.html#activities">Panorama Route</a><a href="/african-sky-villas-tours-and-activities.html#activities">Chimp Eden &amp; Caves</a><a href="/african-sky-villas-tours-and-activities.html#activities">Eswatini</a><a href="/african-sky-villas-tours-and-activities.html#activities">Maputo &middot; Hlane</a></div></div><a class="seeall" href="/african-sky-villas-tours-and-activities.html#activities">All tours &amp; activities</a><svg class="contour" viewBox="0 0 420 420" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 430 C40 340 70 250 130 100 S176 42 206 54 S260 160 300 190 S460 300 520 430"/><path d="M40 430 C70 336 100 260 140 138 S180 80 210 92 S264 198 308 228 S438 312 498 430"/><path d="M70 430 C100 332 130 270 150 176 S184 118 214 130 S268 236 316 266 S416 324 476 430"/><path d="M100 430 C130 328 160 280 160 214 S188 156 218 168 S272 274 324 304 S394 336 454 430"/><path d="M130 430 C160 324 190 290 170 252 S192 194 222 206 S276 312 332 342 S372 348 432 430"/><path d="M160 430 C190 320 220 300 180 290 S196 232 226 244 S280 350 340 380 S350 360 410 430"/><path d="M190 430 C220 316 250 310 190 328 S200 270 230 282 S284 388 348 418 S328 372 388 430"/></svg></div></div></div><div class="mi"><a>Golf <i class="car"></i></a><div class="panel"><div class="mpimg" style="background-image:url(images/collection/golf-escape.jpg)"></div><div class="mpbody"><div class="pcols"><div class="pcol"><h5>The Escape</h5><a href="/golf/">Bushveld Golf &amp; Safari Escape</a><a href="/golf/#days">Your five nights</a><a href="/golf/#film">See the escape</a><a href="/golf/#enquire">Enquire</a></div><div class="pcol"><h5>The Courses</h5><a href="/golf/#courses">Zebula Golf Estate</a><a href="/golf/#courses">Elements Golf Reserve</a><a href="/golf/#courses">Koro Creek</a><a href="/golf/#courses">Legend Golf &amp; Safari</a></div></div><a class="seeall" href="/golf/">Explore the golf escape</a><svg class="contour" viewBox="0 0 420 420" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 430 C40 340 70 250 130 100 S176 42 206 54 S260 160 300 190 S460 300 520 430"/><path d="M40 430 C70 336 100 260 140 138 S180 80 210 92 S264 198 308 228 S438 312 498 430"/><path d="M70 430 C100 332 130 270 150 176 S184 118 214 130 S268 236 316 266 S416 324 476 430"/><path d="M100 430 C130 328 160 280 160 214 S188 156 218 168 S272 274 324 304 S394 336 454 430"/><path d="M130 430 C160 324 190 290 170 252 S192 194 222 206 S276 312 332 342 S372 348 432 430"/><path d="M160 430 C190 320 220 300 180 290 S196 232 226 244 S280 350 340 380 S350 360 410 430"/><path d="M190 430 C220 316 250 310 190 328 S200 270 230 282 S284 388 348 418 S328 372 388 430"/></svg></div></div></div><div class="mi"><a>Destinations <i class="car"></i></a><div class="panel"><div class="mpimg" style="background-image:url(images/collection/c0f152af69.webp)"></div><div class="mpbody"><div class="pcols"><div class="pcol"><h5>South Africa</h5><a href="/african-sky-villas-tours-and-activities.html">Marloth Park</a><a href="/african-sky-villas-tours-and-activities.html#activities">Kruger National Park</a><a href="/golf/">Bela Bela, Limpopo</a><a href="/african-sky-beachside-escape.html">Cape Town</a></div><div class="pcol"><h5>Zambia</h5><a href="/thorntree.html">Livingstone</a><a href="/thorntree-tours.html">Victoria Falls</a><a href="/thorntree-tours.html">The Zambezi</a></div><div class="pcol"><h5>Beyond the Border</h5><a href="/african-sky-villas-tours-and-activities.html#activities">Eswatini</a><a href="/african-sky-villas-tours-and-activities.html#activities">Mozambique</a></div></div><a class="seeall" href="#exp">Where would you like to go</a><svg class="contour" viewBox="0 0 420 420" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 430 C40 340 70 250 130 100 S176 42 206 54 S260 160 300 190 S460 300 520 430"/><path d="M40 430 C70 336 100 260 140 138 S180 80 210 92 S264 198 308 228 S438 312 498 430"/><path d="M70 430 C100 332 130 270 150 176 S184 118 214 130 S268 236 316 266 S416 324 476 430"/><path d="M100 430 C130 328 160 280 160 214 S188 156 218 168 S272 274 324 304 S394 336 454 430"/><path d="M130 430 C160 324 190 290 170 252 S192 194 222 206 S276 312 332 342 S372 348 432 430"/><path d="M160 430 C190 320 220 300 180 290 S196 232 226 244 S280 350 340 380 S350 360 410 430"/><path d="M190 430 C220 316 250 310 190 328 S200 270 230 282 S284 388 348 418 S328 372 388 430"/></svg></div></div></div><div class="mi"><a>Experiences <i class="car"></i></a><div class="panel"><div class="mpimg" style="background-image:url(images/bush-braai.jpg)"></div><div class="mpbody"><div class="pcols"><div class="pcol"><h5>Ways to Travel</h5><a href="/african-sky-villas-tours-and-activities.html#activities">Big 5 Safaris</a><a href="/golf/">Golf &amp; Safari</a><a href="/african-sky-beachside-escape.html">Romantic Getaways</a><a href="/african-sky-villas-tours-and-activities.html">Family Bushveld Stays</a><a href="/african-sky-villas-tours-and-activities.html#activities">River &amp; Water Days</a></div><div class="pcol"><h5>Giving Back</h5><a href="/conservation.html">Conservation &amp; Tap2Protect</a></div></div><a class="seeall" href="#exp">Find your experience</a><svg class="contour" viewBox="0 0 420 420" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 430 C40 340 70 250 130 100 S176 42 206 54 S260 160 300 190 S460 300 520 430"/><path d="M40 430 C70 336 100 260 140 138 S180 80 210 92 S264 198 308 228 S438 312 498 430"/><path d="M70 430 C100 332 130 270 150 176 S184 118 214 130 S268 236 316 266 S416 324 476 430"/><path d="M100 430 C130 328 160 280 160 214 S188 156 218 168 S272 274 324 304 S394 336 454 430"/><path d="M130 430 C160 324 190 290 170 252 S192 194 222 206 S276 312 332 342 S372 348 432 430"/><path d="M160 430 C190 320 220 300 180 290 S196 232 226 244 S280 350 340 380 S350 360 410 430"/><path d="M190 430 C220 316 250 310 190 328 S200 270 230 282 S284 388 348 418 S328 372 388 430"/></svg></div></div></div><div class="mi"><a>About <i class="car"></i></a><div class="panel"><div class="mpimg" style="background-image:url(images/collection/1d4156287f.webp)"></div><div class="mpbody"><div class="pcols"><div class="pcol"><h5>About us</h5><a href="#intro">Our Story</a><a href="#book">Why Book With Us</a><a href="#reviews">Guest Reviews</a><a href="/conservation.html">Conservation</a></div><div class="pcol"><h5>Plan</h5><a href="#when">When to Travel</a><a href="#book">How to Book</a><a href="#footer">Contact</a></div></div><a class="seeall" href="mailto:reservations@africansky.travel?subject=Plan%20my%20African%20Sky%20stay">Plan your stay</a><svg class="contour" viewBox="0 0 420 420" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 430 C40 340 70 250 130 100 S176 42 206 54 S260 160 300 190 S460 300 520 430"/><path d="M40 430 C70 336 100 260 140 138 S180 80 210 92 S264 198 308 228 S438 312 498 430"/><path d="M70 430 C100 332 130 270 150 176 S184 118 214 130 S268 236 316 266 S416 324 476 430"/><path d="M100 430 C130 328 160 280 160 214 S188 156 218 168 S272 274 324 304 S394 336 454 430"/><path d="M130 430 C160 324 190 290 170 252 S192 194 222 206 S276 312 332 342 S372 348 432 430"/><path d="M160 430 C190 320 220 300 180 290 S196 232 226 244 S280 350 340 380 S350 360 410 430"/><path d="M190 430 C220 316 250 310 190 328 S200 270 230 282 S284 388 348 418 S328 372 388 430"/></svg></div></div></div>
     </nav>
     <div class="tools">
       <svg class="ic" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4-4"></path></svg>
@@ -352,35 +380,66 @@ footer{background:var(--espresso);color:var(--cream);padding:66px 0 34px}
 </section>
 
 <section class="collection" id="collection">
+  <svg class="contour c1" viewBox="0 0 420 420" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 430 C40 340 70 250 130 100 S176 42 206 54 S260 160 300 190 S460 300 520 430"/><path d="M40 430 C70 336 100 260 140 138 S180 80 210 92 S264 198 308 228 S438 312 498 430"/><path d="M70 430 C100 332 130 270 150 176 S184 118 214 130 S268 236 316 266 S416 324 476 430"/><path d="M100 430 C130 328 160 280 160 214 S188 156 218 168 S272 274 324 304 S394 336 454 430"/><path d="M130 430 C160 324 190 290 170 252 S192 194 222 206 S276 312 332 342 S372 348 432 430"/><path d="M160 430 C190 320 220 300 180 290 S196 232 226 244 S280 350 340 380 S350 360 410 430"/><path d="M190 430 C220 316 250 310 190 328 S200 270 230 282 S284 388 348 418 S328 372 388 430"/></svg>
   <div class="wrap">
-    <div class="sec-h"><div class="eyebrow">Our Collection</div>
-      <h2 class="serif">Three ways to stay wild</h2><div class="zig"></div></div>
-    <div class="pgrid"><article class="pcard">
-   <div class="pimg pshow"><div class="pslide on" style="background-image:url(images/collection/e5b1e59efa.webp)"></div><div class="pslide" style="background-image:url(images/collection/86a3b0df11.webp)"></div><div class="pslide" style="background-image:url(images/collection/ecbc962916.webp)"></div><div class="pslide" style="background-image:url(images/collection/bcc9ea3dfb.webp)"></div><div class="pslide" style="background-image:url(images/collection/5cba67bc0d.webp)"></div><span class="pdots"><i class=on></i><i></i><i></i><i></i><i></i></span></div>
+    <div class="sec-h"><div class="eyebrow">Stays &middot; Golf &middot; Safaris</div>
+      <h2 class="serif">The African Sky Collection</h2><div class="zig"></div></div>
+    <div class="cwrap">
+      <aside class="cfilters" aria-label="Filter the Collection">
+        <div class="fttl">Choose your filters</div>
+        <div class="fbox" data-group="loc"><h4>Location</h4>
+          <label><input type="checkbox" value="all" checked> All</label>
+          <label><input type="checkbox" value="za"> South Africa</label>
+          <label><input type="checkbox" value="zm"> Zambia</label></div>
+        <div class="fbox" data-group="type"><h4>Experience</h4>
+          <label><input type="checkbox" value="all" checked> All</label>
+          <label><input type="checkbox" value="stay"> Stays</label>
+          <label><input type="checkbox" value="golf"> Golf &amp; Safari</label>
+          <label><input type="checkbox" value="tours"> Tours &amp; Safaris</label></div>
+        <div class="ccount" id="ccount" aria-live="polite"></div>
+      </aside>
+      <div class="pgrid" id="cgrid"><article class="pcard" data-loc="zm" data-type="stay">
+   <span class="mchip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 20 C6 14 8 9 12 4 C16 9 18 14 21 20"/><path d="M7 20 C9 16 10.5 12.5 12 10 C13.5 12.5 15 16 17 20"/></svg><span>A member of<b>The Collection</b></span></span><div class="pimg pshow"><div class="pslide on" style="background-image:url(images/collection/e5b1e59efa.webp)"></div><div class="pslide" style="background-image:url(images/collection/86a3b0df11.webp)"></div><div class="pslide" style="background-image:url(images/collection/ecbc962916.webp)"></div><div class="pslide" style="background-image:url(images/collection/bcc9ea3dfb.webp)"></div><div class="pslide" style="background-image:url(images/collection/5cba67bc0d.webp)"></div><span class="pdots"><i class=on></i><i></i><i></i><i></i><i></i></span></div>
    <div class="pbody">
      <div class="ploc">Livingstone, Zambia</div>
      <h3><a class="ptl" href="/thorntree.html" target="_blank" rel="noopener">Thorn Tree House</a></h3>
      <p>A riverside manor house on the banks of the Zambezi — minutes from Victoria Falls. Let by the room or as a whole house, with a pool, chef and birdlife at the door.</p>
-     <div class="prow"><span class="pprice">US$125 – US$625 / night</span><a class="plink" href="/thorntree.html" target="_blank" rel="noopener">View stay &rsaquo;</a></div>
+     <div class="prow"><span class="pprice">US$125 – US$625 / night</span><a class="plink ex" href="/thorntree.html" target="_blank" rel="noopener">Explore</a></div>
    </div>
- </article><article class="pcard">
-   <div class="pimg pshow"><div class="pslide on" style="background-image:url(images/collection/c0f152af69.webp)"></div><div class="pslide" style="background-image:url(images/collection/e7889949f6.webp)"></div><div class="pslide" style="background-image:url(images/collection/4afe2d67bc.webp)"></div><div class="pslide" style="background-image:url(images/collection/d0cf0350c1.webp)"></div><div class="pslide" style="background-image:url(images/collection/aa5630b204.webp)"></div><span class="pdots"><i class=on></i><i></i><i></i><i></i><i></i></span></div>
+ </article><article class="pcard" data-loc="za" data-type="stay">
+   <span class="mchip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 20 C6 14 8 9 12 4 C16 9 18 14 21 20"/><path d="M7 20 C9 16 10.5 12.5 12 10 C13.5 12.5 15 16 17 20"/></svg><span>A member of<b>The Collection</b></span></span><div class="pimg pshow"><div class="pslide on" style="background-image:url(images/collection/c0f152af69.webp)"></div><div class="pslide" style="background-image:url(images/collection/e7889949f6.webp)"></div><div class="pslide" style="background-image:url(images/collection/4afe2d67bc.webp)"></div><div class="pslide" style="background-image:url(images/collection/d0cf0350c1.webp)"></div><div class="pslide" style="background-image:url(images/collection/aa5630b204.webp)"></div><span class="pdots"><i class=on></i><i></i><i></i><i></i><i></i></span></div>
    <div class="pbody">
      <div class="ploc">Big Bay, Cape Town</div>
      <h3><a class="ptl" href="/african-sky-beachside-escape.html" target="_blank" rel="noopener">Beachside Escape</a></h3>
      <p>A light-filled coastal home steps from the beach — kiteboarding, surf and sunsets over Table Bay, with space for the whole family.</p>
-     <div class="prow"><span class="pprice">Enquire for rates</span><a class="plink" href="/african-sky-beachside-escape.html" target="_blank" rel="noopener">View stay &rsaquo;</a></div>
+     <div class="prow"><span class="pprice">Enquire for rates</span><a class="plink ex" href="/african-sky-beachside-escape.html" target="_blank" rel="noopener">Explore</a></div>
    </div>
- </article><article class="pcard">
-   <div class="pimg pshow"><div class="pslide on" style="background-image:url(images/collection/be9af04c9d.webp)"></div><div class="pslide" style="background-image:url(images/collection/9fd2a87c26.webp)"></div><div class="pslide" style="background-image:url(images/collection/57d4439d21.webp)"></div><div class="pslide" style="background-image:url(images/collection/ddf5183c34.webp)"></div><div class="pslide" style="background-image:url(images/collection/0325fad06f.webp)"></div><span class="pdots"><i class=on></i><i></i><i></i><i></i><i></i></span></div>
+ </article><article class="pcard" data-loc="za" data-type="stay">
+   <span class="mchip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 20 C6 14 8 9 12 4 C16 9 18 14 21 20"/><path d="M7 20 C9 16 10.5 12.5 12 10 C13.5 12.5 15 16 17 20"/></svg><span>A member of<b>The Collection</b></span></span><div class="pimg pshow"><div class="pslide on" style="background-image:url(images/collection/be9af04c9d.webp)"></div><div class="pslide" style="background-image:url(images/collection/9fd2a87c26.webp)"></div><div class="pslide" style="background-image:url(images/collection/57d4439d21.webp)"></div><div class="pslide" style="background-image:url(images/collection/ddf5183c34.webp)"></div><div class="pslide" style="background-image:url(images/collection/0325fad06f.webp)"></div><span class="pdots"><i class=on></i><i></i><i></i><i></i><i></i></span></div>
    <div class="pbody">
      <div class="ploc">Marloth Park, South Africa</div>
      <h3><a class="ptl" href="/african-sky-villas-tours-and-activities.html" target="_blank" rel="noopener">African Sky Villas</a></h3>
      <p>Self-catering villas on the edge of the Kruger, where zebra and kudu wander past the stoep. Your bushveld base for safaris, river days and braais under the stars.</p>
-     <div class="prow"><span class="pprice"><a class="pphotos" href="#asv-stay" data-open-stay>Villa photos</a></span><a class="plink" href="/african-sky-villas-tours-and-activities.html" target="_blank" rel="noopener">View stay &rsaquo;</a></div>
+     <div class="prow"><span class="pprice"><a class="pphotos" href="#asv-stay" data-open-stay>Villa photos</a></span><a class="plink ex" href="/african-sky-villas-tours-and-activities.html" target="_blank" rel="noopener">Explore</a></div>
    </div>
- </article></div>
+ </article><article class="pcard" data-loc="za" data-type="golf"><span class="mchip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 20 C6 14 8 9 12 4 C16 9 18 14 21 20"/><path d="M7 20 C9 16 10.5 12.5 12 10 C13.5 12.5 15 16 17 20"/></svg><span>A member of<b>The Collection</b></span></span><div class="pimg pstill" role="img" aria-label="Bushveld Golf &amp; Safari Escape" style="background-image:url(images/collection/golf-escape.jpg)"></div><div class="pbody"><div class="ploc">Bela Bela, Limpopo &middot; South Africa</div><h3><a class="ptl" href="/golf/" target="_blank" rel="noopener">Bushveld Golf &amp; Safari Escape</a></h3><p>Five nights, four championship courses &mdash; Zebula, Elements, Koro Creek and Legend &mdash; with three guided game drives and bushveld braais under the stars.</p><div class="prow"><span class="pprice">From R40,000 pp sharing</span><a class="plink ex" href="/golf/" target="_blank" rel="noopener">Explore</a></div></div></article><article class="pcard" data-loc="za" data-type="tours"><span class="mchip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 20 C6 14 8 9 12 4 C16 9 18 14 21 20"/><path d="M7 20 C9 16 10.5 12.5 12 10 C13.5 12.5 15 16 17 20"/></svg><span>A member of<b>The Collection</b></span></span><div class="pimg pstill" role="img" aria-label="Kruger Safaris &amp; Day Tours" style="background-image:url(images/fullday-sunrise.jpg)"></div><div class="pbody"><div class="ploc">Marloth Park &middot; Kruger</div><h3><a class="ptl" href="/african-sky-villas-tours-and-activities.html#activities" target="_blank" rel="noopener">Kruger Safaris &amp; Day Tours</a></h3><p>Open-vehicle Kruger safaris, Komati River cruises, e-bike rides and day trips to the Panorama Route, Eswatini and Mozambique.</p><div class="prow"><span class="pprice">Enquire for rates</span><a class="plink ex" href="/african-sky-villas-tours-and-activities.html#activities" target="_blank" rel="noopener">Explore</a></div></div></article><article class="pcard" data-loc="zm" data-type="tours"><span class="mchip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 20 C6 14 8 9 12 4 C16 9 18 14 21 20"/><path d="M7 20 C9 16 10.5 12.5 12 10 C13.5 12.5 15 16 17 20"/></svg><span>A member of<b>The Collection</b></span></span><div class="pimg pstill" role="img" aria-label="Victoria Falls &amp; Zambezi Tours" style="background-image:url(images/zambezi-sunset.jpg)"></div><div class="pbody"><div class="ploc">Livingstone &middot; Zambia</div><h3><a class="ptl" href="/thorntree-tours.html" target="_blank" rel="noopener">Victoria Falls &amp; Zambezi Tours</a></h3><p>The Falls, sunset cruises on the Zambezi, Chobe day trips and more &mdash; arranged from Thorn Tree House.</p><div class="prow"><span class="pprice">Enquire for rates</span><a class="plink ex" href="/thorntree-tours.html" target="_blank" rel="noopener">Explore</a></div></div></article><p class="cempty" id="cempty" hidden>Nothing matches those filters yet &mdash; <a href="mailto:reservations@africansky.travel" style="color:var(--terra)">ask us</a> and we&rsquo;ll plan it.</p></div>
+    </div>
   </div>
+</section>
+
+<section class="golfx" id="golf">
+  <svg class="contour" viewBox="0 0 420 420" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 430 C40 340 70 250 130 100 S176 42 206 54 S260 160 300 190 S460 300 520 430"/><path d="M40 430 C70 336 100 260 140 138 S180 80 210 92 S264 198 308 228 S438 312 498 430"/><path d="M70 430 C100 332 130 270 150 176 S184 118 214 130 S268 236 316 266 S416 324 476 430"/><path d="M100 430 C130 328 160 280 160 214 S188 156 218 168 S272 274 324 304 S394 336 454 430"/><path d="M130 430 C160 324 190 290 170 252 S192 194 222 206 S276 312 332 342 S372 348 432 430"/><path d="M160 430 C190 320 220 300 180 290 S196 232 226 244 S280 350 340 380 S350 360 410 430"/><path d="M190 430 C220 316 250 310 190 328 S200 270 230 282 S284 388 348 418 S328 372 388 430"/></svg><svg class="contour c2" viewBox="0 0 420 420" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 430 C40 340 70 250 130 100 S176 42 206 54 S260 160 300 190 S460 300 520 430"/><path d="M40 430 C70 336 100 260 140 138 S180 80 210 92 S264 198 308 228 S438 312 498 430"/><path d="M70 430 C100 332 130 270 150 176 S184 118 214 130 S268 236 316 266 S416 324 476 430"/><path d="M100 430 C130 328 160 280 160 214 S188 156 218 168 S272 274 324 304 S394 336 454 430"/><path d="M130 430 C160 324 190 290 170 252 S192 194 222 206 S276 312 332 342 S372 348 432 430"/><path d="M160 430 C190 320 220 300 180 290 S196 232 226 244 S280 350 340 380 S350 360 410 430"/><path d="M190 430 C220 316 250 310 190 328 S200 270 230 282 S284 388 348 418 S328 372 388 430"/></svg>
+  <div class="wrap"><div class="grid">
+    <div>
+      <div class="eyebrow">New to the Collection &middot; Golf &amp; Safari</div>
+      <h2 class="serif">Four courses. Three safaris. One wild escape.</h2>
+      <p>Our Bushveld Golf &amp; Safari Escape pairs four of Limpopo&rsquo;s finest courses with guided game drives in the Waterberg bushveld &mdash; green fees, carts, all meals and evening braais taken care of.</p>
+      <div class="gfacts"><span>5 nights</span><span>4 championship courses</span><span>3 game drives</span><span>Bela Bela, Limpopo</span></div>
+      <div class="gbtns"><a class="gbtn" href="/golf/">Explore the golf escape</a><a class="gbtn alt" href="/golf/#enquire">Enquire</a></div>
+      <p class="gnote">From R40,000 per person sharing.</p>
+    </div>
+    <div class="gvid"><video src="golf/video/trailer-16x9.mp4" poster="golf/video/trailer-16x9.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Golf and safari trailer"></video></div>
+  </div></div>
 </section>
 
 <section class="doorstep">
@@ -513,7 +572,7 @@ footer{background:var(--espresso);color:var(--cream);padding:66px 0 34px}
       </div>
       <div class="fcol"><h5>Stays</h5>
         <a href="/thorntree.html">Thorn Tree House</a><a href="/african-sky-beachside-escape.html">Beachside Escape</a>
-        <a href="/african-sky-villas-tours-and-activities.html">African Sky Villas</a><a href="#collection">View all stays</a></div>
+        <a href="/african-sky-villas-tours-and-activities.html">African Sky Villas</a><a href="/golf/">Golf &amp; Safari Escape</a><a href="#collection">View the Collection</a></div>
       <div class="fcol"><h5>Experiences</h5>
         <a href="/african-sky-villas-tours-and-activities.html#activities">Big 5 Safaris</a><a href="/african-sky-villas-tours-and-activities.html#activities">Panorama Route</a>
         <a href="/african-sky-villas-tours-and-activities.html#activities">Komati River</a><a href="/african-sky-villas-tours-and-activities.html#activities">All tours</a></div>
@@ -596,4 +655,24 @@ for(var k=0;k<5;k++){var sp=document.createElement('span');sp.style.backgroundIm
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 setInterval(function(){document.querySelectorAll('.herd').forEach(function(h){
 h.style.transition='transform 1.1s ease-in-out';h.style.transform='translateX(0)';
-setTimeout(function(){h.style.transition='none';h.insertBefore(h.lastElementChild,h.firstElementChild);h.style.transform='translateX(-40px)';},1150)})},1800)})();</script><script>document.querySelectorAll('.pcard').forEach(function(c){var l=c.querySelector('.ptl'),im=c.querySelector('.pimg');if(!l||!im||c.querySelector('[data-open-stay]'))return;im.style.cursor='pointer';im.addEventListener('click',function(){window.open(l.href,'_blank','noopener')})});</script></body></html>
+setTimeout(function(){h.style.transition='none';h.insertBefore(h.lastElementChild,h.firstElementChild);h.style.transform='translateX(-40px)';},1150)})},1800)})();</script><script>document.querySelectorAll('.pcard').forEach(function(c){var l=c.querySelector('.ptl'),im=c.querySelector('.pimg');if(!l||!im||c.querySelector('[data-open-stay]'))return;im.style.cursor='pointer';im.addEventListener('click',function(){window.open(l.href,'_blank','noopener')})});</script><script>
+(function(){
+  var grid=document.getElementById('cgrid'); if(!grid) return;
+  var cards=[].slice.call(grid.querySelectorAll('.pcard')), cnt=document.getElementById('ccount'), empty=document.getElementById('cempty');
+  function vals(g){var box=document.querySelector('.fbox[data-group="'+g+'"]');return [].slice.call(box.querySelectorAll('input:checked')).map(function(i){return i.value});}
+  function apply(){
+    var L=vals('loc'), T=vals('type'), n=0;
+    cards.forEach(function(c){var ok=(L.indexOf('all')>-1||L.indexOf(c.dataset.loc)>-1)&&(T.indexOf('all')>-1||T.indexOf(c.dataset.type)>-1);c.hidden=!ok;if(ok)n++;});
+    cnt.textContent='Showing '+n+' of '+cards.length; empty.hidden=n>0;
+  }
+  document.querySelectorAll('.fbox').forEach(function(box){
+    box.addEventListener('change',function(e){
+      var t=e.target, all=box.querySelector('input[value="all"]'), rest=[].slice.call(box.querySelectorAll('input:not([value="all"])'));
+      if(t===all){ if(all.checked) rest.forEach(function(i){i.checked=false}); else all.checked=true; }
+      else { all.checked=!rest.some(function(i){return i.checked}); }
+      apply();
+    });
+  });
+  apply();
+})();
+</script></body></html>
