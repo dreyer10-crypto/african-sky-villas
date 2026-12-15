@@ -7,7 +7,7 @@
   var SITE = (location.hostname.indexOf('africansky') > -1 || location.protocol.indexOf('http') === 0) ? '' : 'https://africansky.travel';
   var TOURS = SITE + '/african-sky-villas-tours-and-activities.html#activities';
   var A = [
-    {k:['golf','course','zebula','legend','koro','elements','bela','shirt','flag','cap'],
+    {k:['golf & safari','package','golf','golfing','course','zebula','legend','koro','elements','bela','shirt','flag','cap'],
      a:'Our <b>Bushveld Golf &amp; Safari Escape</b> is 5 nights in Bela Bela, Limpopo: 4 rounds (Zebula, Elements, Koro Creek and Legend), 3 guided game drives, every meal and bushveld braais. Every player also receives an <b>authentic South African flag golf shirt and cap</b>. <b>R50 000 per player.</b>',
      l:[['See the golf escape', SITE + '/golf/']]},
     {k:['safari','kruger','game drive','drive','big 5','big five','half','full day','private'],
@@ -19,7 +19,7 @@
     {k:['bike','e-bike','ebike','cycle'],
      a:'The <b>guided e-bike ride</b> in Marloth Park is <b>R800 per person</b>, including R149 insurance.',
      l:[['Book an activity', TOURS]]},
-    {k:['villa','marloth','stay','accommodation','room','sleep','beachside','cape town','big bay','thorn','zambia','victoria','falls','livingstone'],
+    {k:['where to stay','villa','marloth','stay','accommodation','room','sleep','beachside','cape town','big bay','thorn','zambia','victoria','falls','livingstone'],
      a:'Our stays: <b>African Sky Villas</b> in Marloth Park on the edge of the Kruger, the <b>Beachside Escape</b> at Big Bay, Cape Town, and <b>Thorn Tree House</b> on the Zambezi near Victoria Falls (US$125 to US$625 a night).',
      l:[['African Sky Villas', SITE + '/african-sky-villas-tours-and-activities.html'],['Beachside Escape', SITE + '/african-sky-beachside-escape.html'],['Thorn Tree House', SITE + '/thorntree.html']]},
     {g:1,k:['price','cost','rate','how much','pay','eft','card','deposit'],
