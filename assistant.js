@@ -7,8 +7,8 @@
   var SITE = (location.hostname.indexOf('africansky') > -1 || location.protocol.indexOf('http') === 0) ? '' : 'https://africansky.travel';
   var TOURS = SITE + '/african-sky-villas-tours-and-activities.html#activities';
   var A = [
-    {k:['golf','course','zebula','legend','koro','elements','bela','shirt','flag'],
-     a:'Our <b>Bushveld Golf &amp; Safari Escape</b> is 5 nights in Bela Bela, Limpopo: 4 rounds (Zebula, Elements, Koro Creek and Legend), 3 guided game drives, every meal and bushveld braais. Every player also receives an <b>authentic South African flag golf shirt</b>. <b>R50 000 per player.</b>',
+    {k:['golf','course','zebula','legend','koro','elements','bela','shirt','flag','cap'],
+     a:'Our <b>Bushveld Golf &amp; Safari Escape</b> is 5 nights in Bela Bela, Limpopo: 4 rounds (Zebula, Elements, Koro Creek and Legend), 3 guided game drives, every meal and bushveld braais. Every player also receives an <b>authentic South African flag golf shirt and cap</b>. <b>R50 000 per player.</b>',
      l:[['See the golf escape', SITE + '/golf/']]},
     {k:['safari','kruger','game drive','drive','big 5','big five','half','full day','private'],
      a:'Kruger safaris from Marloth Park, per person: <b>shared half day R1,500</b>, <b>shared full day R1,750</b>. Private vehicle: <b>half day R1,950</b>, <b>full day R2,150</b>. Pick-up is from 4:00am. The Kruger conservation fee is paid at the gate (R692 per international adult per day).',
